@@ -1,6 +1,12 @@
 # Study Plan
 The general strategy and techniques I've learned
 
+## Tools
+Quizlet has UCF listed under its colleges and has every class listed along with flashcards for each course and unit in that course.
+* [https://quizlet.com/schools/university-of-central-florida/3012761](Quizlet UCF)
+Gemini Notebook/NotebookLLM is a free google AI tool that can generate problems based off notes. It's not bad.
+* [notebook.google.com](Gemini Notebook)
+
 ## General Process
 1. Reinforce new knowledge after class in a short study session
 2. Before the test reaffirm knowledge using flashcards
