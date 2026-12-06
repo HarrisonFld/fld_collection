@@ -296,6 +296,32 @@
   
   
     <li class="md-nav__item">
+      <a href="../cyber_tools/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cyber Tools
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../game_dev_pipelines/" class="md-nav__link">
         
   
@@ -436,13 +462,30 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#windows-firewall-and-blocking-ips" class="md-nav__link">
+  <a href="#hpcc-4-after-summary" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Windows Firewall and Blocking IPs
+        HPCC 4 After Summary
       </span>
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="HPCC 4 After Summary">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#hpcc-tips-for-next-time" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        HPCC Tips For Next Time
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -602,13 +645,30 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#windows-firewall-and-blocking-ips" class="md-nav__link">
+  <a href="#hpcc-4-after-summary" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Windows Firewall and Blocking IPs
+        HPCC 4 After Summary
       </span>
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="HPCC 4 After Summary">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#hpcc-tips-for-next-time" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        HPCC Tips For Next Time
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -682,7 +742,35 @@
 * Adding users, deleting users, and any user operation can be done here
     * To monitor logged-in users go to Task Manager and click on "Users" tab
 * If a user needs to be added to administrator, click on properties and add user to the role "Administrators"</p>
-<h2 id="windows-firewall-and-blocking-ips">Windows Firewall and Blocking IPs<a class="headerlink" href="#windows-firewall-and-blocking-ips" title="Permanent link">&para;</a></h2>
+<h2 id="hpcc-4-after-summary">HPCC 4 After Summary<a class="headerlink" href="#hpcc-4-after-summary" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Placed 11 / 35 on Sunday</li>
+<li>Jenkins service uptime was not good (66%)</li>
+</ul>
+<h3 id="hpcc-tips-for-next-time">HPCC Tips For Next Time<a class="headerlink" href="#hpcc-tips-for-next-time" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Reinstall scored services while keeping their configurations (many services came with backdoors)<ul>
+<li>Make sure this is possible on each service BEFORE competition</li>
+</ul>
+</li>
+<li>Turn off or remove access to boxes as soon as the competition starts<ul>
+<li>Red team gets access at the same time, so they in en-masse executed scripts on our machines</li>
+<li>Preferably instead of turning them off allow connections only to blackbox and your machine.</li>
+</ul>
+</li>
+<li>Scripts should really be pre-made for the following:<ul>
+<li>Removing every user except required users (jmoney, plinktern)</li>
+<li>Changing the passwords of services could be automatic (possibly, might not be realistic)</li>
+</ul>
+</li>
+<li>Downtime is ALWAYS bad <ul>
+<li>Limit restarts, it adds up overtime</li>
+</ul>
+</li>
+<li>Total360 Antivirus worked</li>
+<li>Look into using Yara to find malicious code</li>
+<li>Make wild passwords lol</li>
+</ol>
 
 
 
